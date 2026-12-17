@@ -1,0 +1,74 @@
+{
+  "modules": [
+    {
+      "code": "301",
+      "name": "Nervous System / Special Senses",
+      "lectures": [
+        { "id": "301-1", "title": "Narcotic Analgesic I", "type": "lecture", "doctor": "Dr. Ahmed Taha", "week": 1 },
+        { "id": "301-2", "title": "Antidepressant drugs", "type": "lecture", "doctor": "Dr. Mohamed Abdelghany", "week": 1 },
+        { "id": "301-3", "title": "Narcotic analgesic II", "type": "lecture", "doctor": "Dr. Ahmed Taha", "week": 1 },
+        { "id": "301-4", "title": "Antiparkinson drugs", "type": "lecture", "doctor": "Dr. Ahmed Taha", "week": 2 },
+        { "id": "301-5", "title": "Antipsychotic drugs", "type": "lecture", "doctor": "Dr. Mohamed Abdelghany", "week": 2 },
+        { "id": "301-6", "title": "Antiepileptic drugs I", "type": "lecture", "doctor": "Dr. Rehab", "week": 2 },
+        { "id": "301-7", "title": "Local anesthetic", "type": "lecture", "doctor": "Dr. Mohamed Abdelghany", "week": 3 },
+        { "id": "301-8", "title": "Antiepileptic drugs II", "type": "lecture", "doctor": "Dr. Rehab", "week": 3 },
+        { "id": "301-9", "title": "Sedative and Hypnotics", "type": "lecture", "doctor": "Dr. Rehab", "week": 3 },
+        { "id": "301-p1", "title": "Practical 1", "type": "practical", "doctor": "Dr. Mostafa Ez-Eldeen", "week": 2 },
+        { "id": "301-p2", "title": "Practical 2", "type": "practical", "doctor": "Dr. Mostafa Ez-Eldeen", "week": 2 },
+        { "id": "301-p3", "title": "Practical 3", "type": "practical", "doctor": "Dr. Mostafa Ez-Eldeen", "week": 3 },
+        { "id": "301-p4", "title": "Practical 4", "type": "practical", "doctor": "Dr. Mostafa Ez-Eldeen", "week": 3 }
+      ]
+    },
+    {
+      "code": "302",
+      "name": "Endocrine Disorders",
+      "lectures": [
+        { "id": "302-1", "title": "Calcium Metabolism", "type": "lecture", "doctor": "Dr. Mohamed Abdelghany", "week": 1 },
+        { "id": "302-2", "title": "Corticosteroids", "type": "lecture", "doctor": "Dr. Mostafa", "week": 1 },
+        { "id": "302-3", "title": "DM", "type": "lecture", "doctor": "Dr. Mohamed Abdelghany", "week": 1 },
+        { "id": "302-4", "title": "Antithyroid drugs", "type": "lecture", "doctor": "Dr. Ahmed Taha", "week": 2 },
+        { "id": "302-5", "title": "Oral hypoglycemic I", "type": "lecture", "doctor": "Dr. Rehab", "week": 2 },
+        { "id": "302-6", "title": "Oral hypoglycemic II", "type": "lecture", "doctor": "Dr. Rehab", "week": 2 },
+        { "id": "302-p1", "title": "Pharmacology Practical", "type": "practical", "doctor": "—", "week": 2 }
+      ]
+    },
+    {
+      "code": "303",
+      "name": "Genitourinary Disorders",
+      "lectures": [
+        { "id": "303-1", "title": "Loop diuretics", "type": "lecture", "doctor": "Dr. Ahmed Taha", "week": 1 },
+        { "id": "303-2", "title": "Sex hormones and contraceptive drugs", "type": "lecture", "doctor": "Dr. M. Abdel-Ghany", "week": 1 },
+        { "id": "303-3", "title": "K+ sparing diuretics", "type": "lecture", "doctor": "Dr. Mostafa", "week": 1 },
+        { "id": "303-4", "title": "Thiazide diuretics", "type": "lecture", "doctor": "Dr. Ahmed Taha", "week": 1 },
+        { "id": "303-5", "title": "CAI and osmotic diuretics", "type": "lecture", "doctor": "Dr. Mostafa", "week": 2 },
+        { "id": "303-6", "title": "Gout", "type": "lecture", "doctor": "Dr. Rehab", "week": 2 },
+        { "id": "303-p1", "title": "Pharmacology Practical 1", "type": "practical", "doctor": "—", "week": 2 },
+        { "id": "303-p2", "title": "Pharmacology Practical 2", "type": "practical", "doctor": "—", "week": 3 }
+      ]
+    },
+    {
+      "code": "304",
+      "name": "Family Medicine",
+      "lectures": [
+        { "id": "304-1", "title": "Introduction to Family Practice", "type": "lecture", "doctor": "Dr. Heba", "week": 1 },
+        { "id": "304-2", "title": "Family Life Cycle and Genogram", "type": "lecture", "doctor": "Dr. Heba", "week": 1 },
+        { "id": "304-3", "title": "Concepts of Family Medicine", "type": "lecture", "doctor": "Dr. Shimaa", "week": 1 },
+        { "id": "304-4", "title": "Evidence-Based Medicine", "type": "lecture", "doctor": "Dr. Shimaa", "week": 1 },
+        { "id": "304-5", "title": "Health and Illness Behavior", "type": "lecture", "doctor": "Dr. Radwa", "week": 1 },
+        { "id": "304-6", "title": "Interviewing Techniques", "type": "lecture", "doctor": "Dr. Radwa", "week": 1 },
+        { "id": "304-7", "title": "Alternative Medicine", "type": "lecture", "doctor": "Dr. Heba", "week": 2 },
+        { "id": "304-8", "title": "Consultation and Communication", "type": "lecture", "doctor": "Dr. Heba", "week": 2 },
+        { "id": "304-9", "title": "Health Promotion", "type": "lecture", "doctor": "Dr. Shimaa", "week": 2 },
+        { "id": "304-10", "title": "Vital Signs and Symptomatology", "type": "lecture", "doctor": "Dr. Shimaa", "week": 2 },
+        { "id": "304-11", "title": "Family Health Records", "type": "lecture", "doctor": "Dr. Radwa", "week": 2 },
+        { "id": "304-12", "title": "Access to Care", "type": "lecture", "doctor": "Dr. Heba", "week": 3 },
+        { "id": "304-13", "title": "Referral and Ethics", "type": "lecture", "doctor": "Dr. Shimaa", "week": 3 },
+        { "id": "304-14", "title": "Health Maintenance", "type": "lecture", "doctor": "Dr. Radwa", "week": 3 },
+        { "id": "304-15", "title": "Coordination of Care", "type": "lecture", "doctor": "Dr. Radwa", "week": 3 },
+        { "id": "304-16", "title": "Revision Session", "type": "lecture", "doctor": "Dr. Heba", "week": 4 },
+        { "id": "304-17", "title": "Applied Nutrition I", "type": "lecture", "doctor": "Dr. Shimaa", "week": 4 },
+        { "id": "304-18", "title": "Applied Nutrition II", "type": "lecture", "doctor": "Dr. Shimaa", "week": 4 }
+      ]
+    }
+  ]
+}
