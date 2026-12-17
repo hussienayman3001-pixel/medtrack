@@ -1,4 +1,4 @@
-﻿import { Preferences } from '@capacitor/preferences';
+import { Preferences } from '@capacitor/preferences';
 import { Capacitor } from '@capacitor/core';
 
 const REFRESH_KEY = 'medtrack_refresh_token';

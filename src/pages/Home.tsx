@@ -1,4 +1,4 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import { useStore } from '../store/useStore';
 import LectureList from '../components/LectureList';
 import Pomodoro from '../components/Pomodoro';

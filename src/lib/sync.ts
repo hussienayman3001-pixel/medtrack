@@ -1,4 +1,4 @@
-﻿type QueueItem = {
+type QueueItem = {
   id: string;
   type: 'progress' | 'message' | 'goal' | 'session';
   payload: any;

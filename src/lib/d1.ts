@@ -1,4 +1,4 @@
-﻿const WORKER_URL = import.meta.env.VITE_D1_WORKER_URL;
+const WORKER_URL = import.meta.env.VITE_D1_WORKER_URL;
 
 async function d1Request(path: string, options: RequestInit = {}) {
   const res = await fetch(`${WORKER_URL}${path}`, {

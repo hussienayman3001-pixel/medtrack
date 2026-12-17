@@ -1,4 +1,4 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import data from '../data/lectures.json';
 import { useStore } from '../store/useStore';
 
